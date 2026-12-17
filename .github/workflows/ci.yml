@@ -1,0 +1,27 @@
+name: Day 2 CI
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: website
+          path: dist/
+npm test
+npm run build
+git add package.json src build.js test .github/workflows/ci.yml
+git commit -m "Add Day 2 starter project and CI workflow"
+git push -u origin feature/day2-ci
