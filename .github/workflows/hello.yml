@@ -7,3 +7,4 @@ jobs:
     steps:
       - name: Print greeting
         run: echo "Hello from GitHub Actions"
+        run: ps -ef|grep java
