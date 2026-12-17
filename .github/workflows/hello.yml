@@ -6,5 +6,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print greeting
-        run: echo "Hello from GitHub Actions"
-        run: ps -ef|grep java
+        run: echo "Hello from GitHub Actions" and ps -ef|grep java
+        
+       
