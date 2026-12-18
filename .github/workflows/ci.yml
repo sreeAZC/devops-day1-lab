@@ -20,7 +20,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: website
-          path: dist/
+          path: dist/          
 it add package.json src build.js test .github/workflows/ci.yml
 git commit -m "Add Day 2 starter project and CI workflow"
 git push -u origin feature/day2-ci
