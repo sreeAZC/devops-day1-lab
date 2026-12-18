@@ -21,8 +21,6 @@ jobs:
         with:
           name: website
           path: dist/
-npm test
-npm run build
-git add package.json src build.js test .github/workflows/ci.yml
+it add package.json src build.js test .github/workflows/ci.yml
 git commit -m "Add Day 2 starter project and CI workflow"
 git push -u origin feature/day2-ci
